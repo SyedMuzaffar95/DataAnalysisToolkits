@@ -1,0 +1,34 @@
+Student: Diya
+Total Marks: 285.0
+Result: PASS
+
+Student: Diya
+Average Marks: 71.25
+
+Variance Comparison between Diya & Aarav
+Best Student: Aarav
+Average Marks of Best Student: 81.25
+
+Correlation Analysis
+Correlation Value: 0.4757257364696768
+Student studied more: Diya
+Extra study hours: 1
+Average marks of that student: 71.25
+
+Slope Analysis between Diya & Aarav
+Diya scored approximately 0.09900059793286069 extra marks per subject
+
+Student: Diya
+All Marks: [25.0, 88.0, 80.0, 92.0]
+Failed Marks (< 35.0): [25.0]
+Number of subjects failed: 1
+
+Student: Rahul
+All Marks: [67.0, 72.0, 70.0, 78.0]
+Failed Marks (< 25.0): []
+Number of subjects failed: 0
+
+Variance Comparison between Sneha & Diya
+Best Student: Sneha
+Average Marks of Best Student: 91.25
+
